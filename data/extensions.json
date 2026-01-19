@@ -1,0 +1,10 @@
+[
+  {
+    "id": "buyfast",
+    "name": "BuyFast Extension",
+    "description": "Quick-buy and automation helper for browsers",
+    "icon": "https://raw.githubusercontent.com/RahulHans31/dealstream--browser/main/icon.png",
+    "version": "Extention",
+    "download_url": "https://github.com/RahulHans31/dealstream--browser/releases/download/Extention/BuyFastExtention.zip"
+  }
+]
